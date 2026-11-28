@@ -5,9 +5,10 @@
 **Equipe:** Francielle dos Santos Silva  
 
 ## Perguntas
-1. Em quais plataformas ocorreram maiores vendas?
-2. Valor médio de vendas "com cupom" e "sem cupom"?
-3. Qual a receita total por localidades?
+1. Em quais plataformas ocorrem maiores vendas?
+4. Valor médio de vendas "com cupom" e "sem cupom"?
+5. Qual a receita total por localidades?
 
 ## Principais conclusões
+- A receita com valor mais expressivo ocorreu através da plataforma Instagram, com uma receita de R$ 31.297,44; seguido por vendas realizadas pelo Site da empresa foi de R$ 25.566,98; e por fim, as vendas através da plataforma Whatssap com uma receita total de R$ 16.949,25.
 - 
