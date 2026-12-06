@@ -30,7 +30,26 @@ Você precisa do [Python](https://www.python.org/downloads/) 3.10 ou mais novo.
 
 1. Baixe o repositório: botão **Code → Download ZIP** (e descompacte), ou:
    ```
-   git clone https://github.com/Francielle24/Desafio-2---Loja-de-Roupas/tree/main
+   git clone https://github.com/Francielle24/Desafio-2---Loja-de-Roupas
    ```
+   2. Abra o terminal **dentro da pasta do projeto** e instale as bibliotecas:
+   ```
+   pip install -r requirements.txt
+   ```
+3. Abra o Jupyter:
+   ```
+   python -m jupyter lab
+   ```
+4. No navegador, clique em `Francielle_projeto.ipynb` e use **Run → Run All Cells**.
+
+> O notebook precisa estar na mesma pasta que a pasta `dados/`. Se mover o arquivo `.ipynb` sozinho, ele não encontra os dados.
+
+### No Google Colab (sem instalar nada)
+1. Clique no botão **Abrir no Colab** no topo desta página.
+2. No Colab, use **Ambiente de execução → Executar tudo**.
+
+O notebook baixa os dados sozinho deste repositório, então não é preciso enviar nenhum arquivo.
+
+
 
   
