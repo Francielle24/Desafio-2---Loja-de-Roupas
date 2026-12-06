@@ -23,5 +23,14 @@
 ## Como rodar
 
 ### Só para ver
-Clique em
+Clique em `Francielle_projeto.ipynb` aqui no GitHub. O notebook aparece com todas as tabelas e gráficos, sem instalar nada.
+
+### No seu computador
+Você precisa do [Python](https://www.python.org/downloads/) 3.10 ou mais novo.
+
+1. Baixe o repositório: botão **Code → Download ZIP** (e descompacte), ou:
+   ```
+   git clone https://github.com/Francielle24/Desafio-2---Loja-de-Roupas/tree/main
+   ```
+
   
