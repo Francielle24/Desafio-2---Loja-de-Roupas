@@ -14,4 +14,5 @@
 - O valor médio de pedidos com cupons foi de 192.29 e sem cupons de 167.83 itens pedidos. Considerando o teste Welt o valor p que avalia o nível de significância dos resultado foi igual á 0.0166.
 - A capital São Luís obteve a maior receita no valor de R$44.885,58; a segunda maior receita ocorreu na cidade de São José de Ribamar, totalizando R$15.609,40 em vendas; a cidade de Paço do Lumiar atingiu o valor de R$10.258,48 em vendas, alcançando a terceira maior em receitas e a cidade de Raposa com apenas 19 pedidos, resultando em 3.060,22 de receita.
 
-## Arquivos       
+## Arquivos   
+- `Francielle_projeto.ipynb` : notebook com a análise completa
