@@ -6,13 +6,13 @@
 
 ## Perguntas
 1. Em quais plataformas ocorrem maiores vendas?
-2. Valor médio de vendas "com cupom" e "sem cupom"?
+2. Qual o valor médio de vendas "com cupom" e "sem cupom"?
 3. Qual a receita total por localidades?
 
 ## Principais conclusões
 - A receita mais expressiva ocorreu pelo **Instagram**, com **R$ 31.297,44**; seguido pelo **Site**, com **R$ 25.566,98**; e, por fim, pelo **WhatsApp**, com **R$ 16.949,25**.
-- O valor médio de pedidos com cupons foi de 192.29 e sem cupons de 167.83. Considerando o teste t de Welch o valor p que avalia o nível de significância dos resultado foi igual á 0.0166.
-- A capital São Luís obteve a maior receita no valor de R$44.885,58; a segunda maior receita ocorreu na cidade de São José de Ribamar, totalizando R$15.609,40 em vendas; a cidade de Paço do Lumiar atingiu o valor de R$10.258,48 em vendas, alcançando a terceira maior em receitas e a cidade de Raposa com apenas 19 pedidos, resultando em 3.060,22 de receita.
+- O valor médio dos pedidos **com cupom** foi de **R$ 192,29**, contra **R$ 167,83** nos pedidos **sem cupom** (teste de Mann-Whitney: *p* = 0,0166; teste *t* de Welch: *p* = 0,00997, indicando diferença estatisticamente significativa ao nível de 5%).
+- **São Luís** liderou a receita com **R$ 44.885,58**, seguida por **São José de Ribamar** (**R$ 15.609,40**), **Paço do Lumiar** (**R$ 10.258,48**) e **Raposa**, com 19 pedidos e receita de **R$ 3.060,22**.
 
 ## Arquivos   
 - `Francielle_projeto.ipynb` : notebook com a análise completa
