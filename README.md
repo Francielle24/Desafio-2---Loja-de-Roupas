@@ -16,8 +16,8 @@
 
 ## Arquivos   
 - `Francielle_projeto.ipynb` : notebook com a análise completa
-- `loja_roupas_online.csv` : base original, sem alterações
-- `loja_roupas_tratada.csv` : base depois da limpeza
+- `dados/loja_roupas_online.csv` : base original, sem alterações
+- `dados/loja_roupas_tratada.csv` : base depois da limpeza
 - `requirements.txt` : bibliotecas necessárias para rodar o notebook
 
 ## Como rodar
